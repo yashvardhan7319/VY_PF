@@ -316,6 +316,7 @@ const EDUCATION = [
 const CERTS = [
   { label: "IBM Machine Learning Professional", meta: "Coursera · JD1TYDY5QBH", year: "2025", link: "https://drive.google.com/file/d/1BgxFyttFrIejjsiX7gqee-PmY1gk6Xsv/view?usp=sharing" },
   { label: "Deloitte Australia — Tech Job Simulation", meta: "Forage", year: "2026", link: "https://drive.google.com/file/d/1s0Kw80lsmZ6VnzRh0JTsY5BQ-UQjgYnS/view?usp=sharing" },
+  {label: "PWC Advisory Launchpad Program - SAP", meta: "PWC", year: "2025", link: "https://drive.google.com/file/d/1MVll31U6YUHbb7FByS4hFF_LnQkxtumj/view?usp=drive_link"}
 ];
 
 const ACHIEVEMENTS = [
