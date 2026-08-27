@@ -296,13 +296,25 @@ const EXPERIENCE = [
   {
     role: "Python Developer Intern",
     org: "DGPL",
-    dates: "Sep 2025 — Mar 2026",
+    dates: "Sep 2025 – Mar 2026",
     link: "https://drive.google.com/file/d/1xaDeQRwV7FEJcvfTwm4nMYPKES2tUBZP/view?usp=sharing",
     bullets: [
       "Developed and maintained Python-based applications and backend modules",
       "Assisted in API development, testing, debugging, and feature implementation",
       "Collaborated with the team to improve application performance and reliability",
       "Participated in SDLC activities and technical documentation",
+    ],
+  },
+  {
+    role: "Team Lead & Full Stack Developer Intern",
+    org: "MEUN PRIVATE LIMITED",
+    dates: "Jul 27, 2026 – Aug 27, 2026",
+    link: "https://drive.google.com/file/d/1H3zicl-YtV0Xi-ytG6hBm9OliFZIzarM/view?usp=drivesdk",
+    bullets: [
+      "Led the development of a complete website from scratch, taking ownership of the project from planning to implementation",
+      "Designed and developed responsive frontend interfaces and integrated backend functionality to deliver a complete full-stack web solution",
+      "Managed the development workflow, coordinated tasks, and guided team members throughout the project",
+      "Implemented, tested, and refined core features to ensure functionality, usability, and performance",
     ],
   },
 ];
