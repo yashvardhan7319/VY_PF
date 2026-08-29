@@ -309,7 +309,7 @@ const EXPERIENCE = [
     role: "Team Lead & Full Stack Developer Intern",
     org: "MEUN PRIVATE LIMITED",
     dates: "Jul 27, 2026 – Aug 27, 2026",
-    link: "https://drive.google.com/file/d/1H3zicl-YtV0Xi-ytG6hBm9OliFZIzarM/view?usp=drivesdk",
+    link: "https://drive.google.com/file/d/1LICn_v4tfowwD4X61nzxMLbcISZDxlA2/view?usp=sharing",
     bullets: [
       "Led the development of a complete website from scratch, taking ownership of the project from planning to implementation",
       "Designed and developed responsive frontend interfaces and integrated backend functionality to deliver a complete full-stack web solution",
