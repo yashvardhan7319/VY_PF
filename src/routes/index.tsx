@@ -48,7 +48,7 @@ const PHONE = "+91 8789195204";
 const LINKEDIN = "https://linkedin.com/in/yash-vardhan-295578342";
 const GITHUB = "https://github.com/yashvardhan7319";
 const RESUME =
-  "https://drive.google.com/file/d/1WIjuheA-l8lq4uBXHk7OG9d5naLMCVLu/view?usp=sharing";
+  "https://drive.google.com/file/d/1AqAjH6beKdkX7UAZwzFgwOSrHWmqyM9V/view?usp=sharing";
 const gmailCompose = (subject?: string) => {
   const url = new URL("https://mail.google.com/mail/");
   url.searchParams.set("view", "cm");
