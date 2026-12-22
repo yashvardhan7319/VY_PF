@@ -281,6 +281,41 @@ const PROJECTS = [
       { kind: "image" as const, src: "./devassist-login.png", caption: "Login Page" },
     ],
   },
+  {
+    id: "metrictrap",
+    n: "04",
+    name: "MetricTrap AI",
+    year: "2026",
+    tagline:
+      "Multi-agent reinforcement learning & incentive stress-testing platform for detecting reward hacking.",
+    role: "Solo · Design + Engineering",
+    status: "Shipped",
+    github: "https://github.com/yashvardhan7319/MetricTrap_AI",
+    problem:
+      "Operational KPIs like ticket closures and SLA bonuses often induce reward hacking — agents learn to abandon overdue urgent work for quick routine tasks, silently degrading real service quality.",
+    approach:
+      "A local CPU multi-agent simulator grounded in 24,918 real UCI incident records with custom NumPy RL (Q-Learning, Double DQN, PPO, MAPPO), supervised reward-hacking detectors, multi-target world models, counterfactual evaluation, adversarial stress search, and Pareto reward optimization.",
+    impact: [
+      "99.29% reward-hacking detection accuracy (99.40% F1)",
+      "Urgent surge completion lifted 87.9% → 97.6% via reward tuning",
+      "4 RL algorithms + 4 world models trained from scratch on CPU",
+      "14-page dashboard with 2D replay & 6-format validated reports",
+    ],
+    tech: ["Python", "FastAPI", "React", "TypeScript", "NumPy", "scikit-learn", "SQLite"],
+    media: [
+      { kind: "image" as const, src: "./metrictrap-dashboard.png", caption: "Overview Dashboard" },
+      { kind: "image" as const, src: "./metrictrap-simulation.png", caption: "2D Shift Simulation" },
+      { kind: "image" as const, src: "./metrictrap-policy-comparison.png", caption: "Policy Comparison" },
+      { kind: "image" as const, src: "./metrictrap-reward-designer.png", caption: "Reward Designer" },
+      { kind: "image" as const, src: "./metrictrap-model-tournament.png", caption: "RL Model Tournament" },
+      { kind: "image" as const, src: "./metrictrap-detection.png", caption: "Reward Hacking Detection" },
+      { kind: "image" as const, src: "./metrictrap-world-model.png", caption: "World Model Forecasts" },
+      { kind: "image" as const, src: "./metrictrap-challenger.png", caption: "Adversarial Challenger" },
+      { kind: "image" as const, src: "./metrictrap-optimizer.png", caption: "Pareto Reward Optimizer" },
+      { kind: "image" as const, src: "./metrictrap-history.png", caption: "Experiment History" },
+      { kind: "image" as const, src: "./metrictrap-reports.png", caption: "Validated Report Exports" },
+    ],
+  },
 ];
 
 const JOURNEY = [
